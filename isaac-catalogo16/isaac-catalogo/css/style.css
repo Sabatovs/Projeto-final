@@ -5,10 +5,10 @@
   --panel:#5c372c;      /* fundo dos painéis */
   --panel2:#4b2c23;     /* fundo dos cartões dentro dos painéis */
   --text:#f6ece3;       /* texto normal */
-  --muted:#e0cdbf;      /* texto mais apagadinho */
-  --accent:#f4b45e;     /* links, botões e destaques */
+  --muted:#e0cdbf;      /* texto mais apagadinho ou esmaecido */
+  --accent:#f4b45e;     /* links tipo na parte de itens da wiki, botões e destaques */
   --onaccent:#26140f;   /* cor do texto em cima do accent */
-  --titulo:#d9b06a;     /* títulos (amarelo da logo) */
+  --titulo:#d9b06a;     /* títulos (amarelo da logo de isaac) */
   --rule:#3b2119;       /* linhas embaixo dos títulos */
   --line:#7d4c3c;       /* bordas */
   --gold:#e9b96e;       /* dourado do menu */
@@ -20,12 +20,12 @@
   --fundo-topo:#101014;   /* faixa da logo e rodapé */
   --texto-fundo:#dddddd;  /* texto do rodapé */
   --link-fundo:#e9b96e;   /* link do rodapé */
-  --sub:#e9b96e;          /* "Catálogo dos 100 itens" ao lado da logo */
+  --sub:#e9b96e;          /* "Catálogo dos 100 itens" do lado da logo principal fixa */
 
   --fonte:"Comic Sans MS","Comic Sans","Comic Neue","Chalkboard SE",sans-serif;
 
   box-sizing:border-box;
-  font-size:100%;       /* o botão A+/A- do painel de acessibilidade mexe nisso */
+  font-size:100%;       /* o botão A+/A- do painel de acessibilidade mexe nisso ae*/
   padding-top:env(safe-area-inset-top,0px);      
   padding-bottom:env(safe-area-inset-bottom,0px);
 }
@@ -33,7 +33,7 @@
 :root[data-theme="light"]{
   --fundo:#efe4d6; --fundo-topo:#e2d2bd; --texto-fundo:#3b2119; --link-fundo:#7a3a10; --sub:#6b3f12;
 }
-/* alto contraste: painéis pretos com letras claras */
+/* alto contraste: painéis pretos com letras claras, la da ascessibilidade */
 :root[data-contrast="high"]{
   --panel:#000; --panel2:#000; --text:#fff; --muted:#fff; --accent:#ffd27a;
   --titulo:#ffd27a; --rule:#fff; --line:#fff; --onaccent:#000;
@@ -42,7 +42,7 @@
 /* ---------- 2. BASE ---------- */
 *{box-sizing:border-box}
 
-/* o body é uma coluna: topo,imagem da sala do basemant que fica no meio do site e (que estica) e rodapé lá embaixo */
+/* o body é a coluna: topo,imagem da sala do basemant 1 que fica no meio do site e (que estica) e rodapé lá embaixo */
 body{margin:0; display:flex; flex-direction:column; min-height:100dvh;
   background:var(--fundo); color:var(--text); font:1rem/1.55 var(--fonte)}
 
@@ -62,13 +62,13 @@ input,textarea{width:100%; padding:.6rem; background:var(--panel2); color:var(--
 .ok{color:var(--accent); font-weight:700}   /* mensagem de "enviado" do contato */
 
 /* ---------- 3. TOPO E MENU ----------
-   Os dois ficam alinhados com a sala (1100px) usando esse cálculo do padding. */
+   Os dois ficam alinhados com a sala (basement)(1100px) usando esse cálculo do padding. */
 header.wiki{display:flex; align-items:center; gap:.7rem; background:var(--fundo-topo);
   padding:.9rem max(1rem,calc((100% - 1100px)/2 + 76px))}
 .logo{margin:0; line-height:0}
 .logo img{height:clamp(40px,6vw,56px); width:auto}
 .sub{margin:.9rem 0 0; color:var(--sub); font-size:clamp(.85rem,1.8vw,1.15rem)}   /* "Catálogo dos 100 itens" */
-header.wiki .isaac{height:76px; width:auto; margin-left:auto; margin-right:-66px}   /* Isaac chorando à direita */
+header.wiki .isaac{height:76px; width:auto; margin-left:auto; margin-right:-66px}   /* icone do Isaac chorando à direita */
 
 nav.tabsnav{display:flex; flex-wrap:wrap; align-items:center; gap:.2rem;
   padding:0 max(1rem,calc((100% - 1100px)/2 + 44px));
@@ -85,7 +85,7 @@ nav.tabsnav a[aria-current=page]{background:#4b2c23; color:#f4b45e; border-botto
 .navlogin:hover{background:#ffc878}
 
 /* ---------- 4. SALA ----------
-   A moldura de tijolos é a imagem img/sala.png (border-image) e img/sala-chao.png repetido. O flex:1 faz a sala esticar até o rodapé. */
+   A moldura do basement é a imagem img/sala.png (border-image) e img/sala-chao.png repetido. O flex:1 faz a sala esticar até o rodapé. */
 .room{flex:1; width:min(1100px,calc(100% - 1.5rem)); margin:0 auto; padding:.6rem 1rem;
   border:44px solid transparent; border-image:url(../img/sala.png) 62/44px round;
   background:#6e4338 url(../img/sala-chao.png) 0 0/400px 400px repeat; background-clip:padding-box}
