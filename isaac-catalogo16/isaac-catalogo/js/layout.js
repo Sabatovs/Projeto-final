@@ -35,9 +35,9 @@ const topo = `
 // ---------- Parte de baixo da página ----------
 const rodape = `
 <!-- <footer>: o rodapé do site -->
-<footer><p>Projeto acadêmico · Desenvolvimento de Interfaces 2/2026 · Conteúdo inspirado na wiki do
+<footer><p>Projeto acadêmico · Desenvolvimento de Interfaces · Conteúdo inspirado na wiki do
   <a href="https://bindingofisaacrebirth.fandom.com/wiki/Binding_of_Isaac:_Rebirth_Wiki">Binding of Isaac Fandom</a>.
-  The Binding of Isaac é marca de seus criadores.</p></footer>
+ .</p></footer>
 
 <!-- botão redondo fixo no canto de baixo (♿ = símbolo de acessibilidade) -->
 <button class="a11y-fab" id="btnA11y" aria-haspopup="dialog" aria-label="Abrir opções de acessibilidade"><span aria-hidden="true">♿&#xFE0E;</span></button>
